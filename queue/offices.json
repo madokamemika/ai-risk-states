@@ -1,4 +1,85 @@
 {
-  "checked": "2026-10-13",
-  "flags": []
+  "checked": "2026-12-02",
+  "flags": [
+    {
+      "id": "bill-cassidy",
+      "filed_as": "U.S. Senator from Louisiana",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "cynthia-lummis",
+      "filed_as": "U.S. Senator from Wyoming",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "dan-sullivan",
+      "filed_as": "U.S. Senator from Alaska",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "dick-durbin",
+      "filed_as": "U.S. Senator from Illinois",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "gary-peters",
+      "filed_as": "U.S. Senator from Michigan",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "jeanne-shaheen",
+      "filed_as": "U.S. Senator from New Hampshire",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "john-cornyn",
+      "filed_as": "U.S. Senator from Texas",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "joni-ernst",
+      "filed_as": "U.S. Senator from Iowa",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "lindsey-graham",
+      "filed_as": "U.S. Senator from South Carolina until 11 July 2026",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "roy-cooper",
+      "filed_as": "Governor of North Carolina until January 2025",
+      "wikidata_says": "North Carolina governor is now Josh Stein"
+    },
+    {
+      "id": "sarah-huckabee-sanders",
+      "filed_as": "Governor of Arkansas",
+      "wikidata_says": "Arkansas governor is now Q27986907"
+    },
+    {
+      "id": "steve-daines",
+      "filed_as": "U.S. Senator from Montana",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "susan-collins",
+      "filed_as": "U.S. Senator from Maine",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "thom-tillis",
+      "filed_as": "U.S. Senator from North Carolina",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "tina-smith",
+      "filed_as": "U.S. Senator from Minnesota",
+      "wikidata_says": "no open US Senate seat found"
+    },
+    {
+      "id": "tom-cotton",
+      "filed_as": "U.S. Senator from Arkansas",
+      "wikidata_says": "no open US Senate seat found"
+    }
+  ]
 }
